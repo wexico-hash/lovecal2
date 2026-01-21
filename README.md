@@ -1,11 +1,27 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# Harmony Tracker
 
-  <h1>Built with AI Studio</h2>
+## How to Install on your Phone (The Easy Way)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+**Do not try to run these files on your computer.**
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1.  Go back to the chat/website where you created this.
+2.  Copy the **URL (Link)** of the Preview window.
+3.  Send that link to your phone.
+4.  Open the link in Chrome (Android) or Safari (iOS).
+5.  **Android:** Tap the "Install" button in the app, or tap the browser menu (3 dots) -> "Add to Home Screen".
+6.  **iOS:** Tap the "Share" button (box with arrow) -> "Add to Home Screen".
 
-</div>
+## How to Run Locally (The Developer Way)
+
+If you are a developer and want to run the source code on your computer, you cannot just open `index.html`. You must run a local web server.
+
+### Using Node.js
+1.  Open a terminal in this folder.
+2.  Run `npx serve`
+3.  Open the localhost link provided.
+
+### Using Python
+1.  Open a terminal in this folder.
+2.  Run `python3 -m http.server`
+3.  Open `http://localhost:8000`

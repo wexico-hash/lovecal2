@@ -1,0 +1,7 @@
+{
+  "name": "Harmony Tracker: Cycle & Context",
+  "description": "A relationship-focused menstrual calendar that correlates cycle phases with WhatsApp chat moods and personal events to help partners navigate emotional patterns with empathy.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
